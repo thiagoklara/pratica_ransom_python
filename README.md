@@ -1,6 +1,3 @@
-O texto já está convertido e formatado em **Markdown** no bloco abaixo. Você pode copiar o conteúdo diretamente para utilizar no seu arquivo `.md` (como um `README.md` do GitHub, por exemplo):
-
-```markdown
 # Laboratório: Criptografia e Descriptografia com AES (Simulação de Ransomware)
 
 **Objetivo Principal:** Criar scripts Python para criptografar e descriptografar um arquivo de texto, utilizando a linguagem Python e o algoritmo de criptografia AES.
